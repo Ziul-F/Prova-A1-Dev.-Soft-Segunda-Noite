@@ -1,0 +1,19 @@
+### Listar todas as tarefas
+GET http://localhost:54522/api/chamado/listar
+
+### Cadastrar uma nova tarefa
+POST http://localhost:54522/api/chamado/cadastrar
+Content-Type: application/json
+
+{
+    "descricao": "Trocar memórias"
+}
+
+### Listar Não Resolvidos
+GET http://localhost:54522/api/chamado/naoresolvido
+
+### Listar Resolvidos
+GET http://localhost:54522/api/chamado/resolvidos
+
+### Alterar Status
+PATCH http://localhost:54522/api/chamado/alterar/1
